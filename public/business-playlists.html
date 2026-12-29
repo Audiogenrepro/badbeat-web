@@ -2,74 +2,203 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>BADBEAT business playlists</title>
+<title>BADBEAT | Playlists for Las Vegas businesses</title>
+<meta name="description" content="Custom playlists for bars, restaurants, retail stores, salons and spas in Las Vegas.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;700;900&display=swap">
+<meta property="og:title" content="BADBEAT | Playlists for Las Vegas businesses">
+<meta property="og:description" content="Music for every hour you're open.">
+<meta property="og:image" content="https://www.djbadbeat.com/biz-headphones.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;900&display=swap">
 <style>
+:root{--ink:#050505;--red:#ff3a1d;--pale:#ffd3c9;--soft:#c9c2c0;--edge:max(20px,calc((100vw - 1200px)/2))}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:#000;color-scheme:light;font:17px/1.55 Figtree,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}h1,h2,h3,p,ul{margin:0}
-h1{font-size:clamp(40px,7vw,76px);line-height:1.02;font-weight:900;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(28px,4vw,42px);line-height:1.08;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
-h3{font-size:21px;line-height:1.25;font-weight:700}
-.band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1160px)/2))}
-.dark{background:#000;color:#fff}.grey{background:#ececec}
-.logo{font-size:32px;line-height:1;letter-spacing:-.02em;font-weight:900}.logo span{font-weight:300}
-header{position:relative;overflow:hidden}
-header>*{position:relative}
-.lead{font-size:20px;line-height:1.5;max-width:34em;margin-top:20px}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.go a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font-weight:700;text-decoration:none;border:2px solid currentColor}
-.go a.on{background:#fff;color:#000;border-color:#fff}
-.go a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #888;outline-offset:3px}
-.two,.three{display:grid;gap:36px 48px;margin-top:36px}
-.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
-.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
-.three>div{border-top:4px solid;padding-top:16px}
-.two p,.three p{margin-top:8px;max-width:36em}
-.big{font-size:clamp(24px,3.6vw,38px);line-height:1.3;font-weight:700;margin-top:28px;text-wrap:pretty}
-.mail{display:inline-block;font-size:clamp(24px,5.4vw,56px);line-height:1.1;font-weight:900;letter-spacing:-.02em;margin-top:24px}
-.foot{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:56px;font-size:16px}
-.foot a{display:inline-flex;min-height:44px;align-items:center}.foot span{display:inline-flex;align-items:center}
-header.band{padding-top:36px;padding-bottom:40px}.intro{max-width:820px;margin-top:64px}
-.day{margin-top:56px}.bars{display:flex;align-items:flex-end;gap:clamp(2px,.5vw,7px);height:clamp(140px,22vw,260px)}.bars i{flex:1;background:#fff}
-.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:2px solid #fff;padding-top:14px}.times p{font-size:16px;line-height:1.4;margin-top:4px}
-.cap{font-size:15px;color:#c4c4c4;margin-top:20px}
-@media(max-width:480px){.times h3{font-size:17px}.times p{font-size:14px}.times{gap:10px}}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:18px/1.55 Figtree,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3,p,ol,ul,dl,dd,fieldset{margin:0}img{display:block;max-width:100%}
+h1{font-size:clamp(44px,7.4vw,104px);line-height:.96;font-weight:900;letter-spacing:-.035em;text-wrap:balance;max-width:11em}
+h2{font-size:clamp(34px,4.6vw,60px);line-height:1.02;font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;font-weight:900;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(64px,8vw,120px) var(--edge)}
+.dark{background:var(--ink);color:#fff}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:36em;margin-top:20px;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;font:700 18px/1.2 Figtree,Arial,sans-serif;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#000;cursor:pointer}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.line{background:none;border-color:#fff;color:#fff}.btn.line:hover{background:#fff;color:#000}
+
+.hero{background:var(--ink);color:#fff;padding:32px var(--edge) clamp(40px,5vw,64px)}
+.hero .logo{width:190px;height:auto}
+.hero h1{margin-top:clamp(56px,9vw,120px)}
+.hero .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px 48px;margin-top:28px}
+.hero .lead{margin:0;max-width:30em}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+
+.day{background:var(--ink)}
+.pick{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;color:#fff;padding:0 var(--edge) 24px;border:0}
+.pick legend{float:left;padding:0;margin-right:28px;color:var(--soft);line-height:44px}
+.pick label{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:20px;cursor:pointer;border-bottom:3px solid transparent}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.pick label:has(:checked){border-color:var(--red)}
+.pick label:has(:focus-visible){outline:3px solid #fff;outline-offset:4px}
+.parts{display:none}
+.day:has(#rest:checked) .rest,.day:has(#bar:checked) .bar{display:grid}
+.rest{grid-template-columns:1fr 1fr 1fr}.bar{grid-template-columns:1fr 1fr}
+.part{display:flex;flex-direction:column;padding:32px clamp(20px,2.6vw,40px) 0;min-height:440px;overflow:hidden}
+.parts .part:first-child{padding-left:var(--edge)}.parts .part:last-child{padding-right:var(--edge)}
+.p1{background:var(--pale);color:#000}.p2{background:var(--red);color:#000}.p3{background:#2a0a05;color:#fff}
+.part h3{font-size:clamp(28px,3vw,42px);letter-spacing:-.025em;line-height:1.05}
+.part .vibe{margin-top:10px;font-size:19px;line-height:1.4;max-width:22em}
+.part .who{margin-top:18px;font-weight:700;max-width:22em}
+.wave{display:flex;align-items:flex-end;gap:4px;height:130px;margin-top:auto;padding-top:32px}
+.wave i{flex:1;background:currentColor}
+.cap{color:var(--soft);font-size:16px;padding:18px var(--edge) 0}
+
+.places{display:grid;grid-template-columns:1fr 1.5fr;gap:48px 80px}
+.places dl>div{display:grid;grid-template-columns:minmax(150px,.7fr) 1.3fr;gap:4px 24px;align-items:baseline;padding:22px 0;border-top:2px solid var(--ink)}
+.places dl>div:last-child{border-bottom:2px solid var(--ink)}
+dt{font-size:clamp(24px,2.4vw,30px);line-height:1.15;font-weight:900;letter-spacing:-.02em}
+
+.how{background:#f1eeed}
+.how ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 32px;margin-top:56px;counter-reset:n}
+.how li{counter-increment:n}
+.how li::before{content:counter(n);display:block;font-size:72px;line-height:1;font-weight:900;letter-spacing:-.04em;color:#d42a10;margin-bottom:16px}
+.how li p{margin-top:8px}
+
+.me{display:grid;grid-template-columns:1.15fr 1fr;background:var(--ink);color:#fff}
+.me .pic{min-height:560px;background:url(/biz-headphones.jpg) 50% 50%/cover}
+.me .txt{padding:clamp(56px,7vw,110px) var(--edge) clamp(56px,7vw,110px) clamp(28px,5vw,80px)}
+.me p+p{margin-top:16px}
+
+.hear{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+.hear>div{display:flex;flex-direction:column}
+.hear p{margin:8px 0 20px}
+.hear iframe{display:block;width:100%;height:166px;border:0;background:#eee;margin-top:auto}
+
+.ask{display:grid;grid-template-columns:1fr 1.5fr;gap:40px 80px;padding-top:0}
+details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
+summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-size:21px;line-height:1.3;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:30px;line-height:1}details[open] summary::after{content:"\2212"}
+details p{padding:0 40px 24px 0;max-width:38em}
+
+.book{display:grid;grid-template-columns:1fr 1.4fr;gap:48px 80px}
+.book form{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.book label{display:grid;gap:8px;font-weight:700}
+.wide{grid-column:1/-1}
+.book input,select,textarea{width:100%;min-height:54px;padding:12px 14px;border:2px solid #8a8280;border-radius:0;background:#161313;color:#fff;font:400 18px/1.4 Figtree,Arial,sans-serif;color-scheme:dark}
+.book input:focus,select:focus,textarea:focus{border-color:#fff}
+.note{color:var(--soft);font-size:16px}
+.mail{display:inline-block;margin-top:24px;font-weight:700;font-size:20px;text-underline-offset:5px;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;gap:8px 32px;padding:24px var(--edge) 40px;background:var(--ink);color:var(--soft);font-size:16px;align-items:center}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:960px){.how ol{grid-template-columns:1fr 1fr}.hear{grid-template-columns:1fr}.places,.ask,.book{grid-template-columns:1fr}}
+@media(max-width:760px){
+.rest,.bar{grid-template-columns:1fr}.part,.parts .part:first-child,.parts .part:last-child{min-height:0;padding:28px 20px 0}.wave{height:84px;padding-top:24px}
+.pick legend{float:none;width:100%;line-height:1.4}
+.me{grid-template-columns:1fr}.me .pic{min-height:0;aspect-ratio:4/3}.me .txt{padding:48px 20px 64px}
+.go,.go .btn{width:100%}}
+@media(max-width:520px){.book form,.how ol{grid-template-columns:1fr}.how li{display:grid;grid-template-columns:56px 1fr}.how li::before{font-size:48px;grid-row:1/3;margin:0}.how li p{grid-column:2}.places dl>div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band dark">
-<div class="logo"><span>bad</span>beat.</div>
-<div class="intro"><h1>Playlists made for your business</h1>
-<p class="lead">Music for bars, restaurants, retail stores, salons and spas in Las Vegas, built around your space, your guests and your hours.</p>
-<div class="go"><a class="on" href="#contact">Talk about your place</a><a href="#how">See how it works</a></div></div>
-<div class="day"><div class="bars" aria-hidden="true"><i style="height:16%"></i><i style="height:33%"></i><i style="height:18%"></i><i style="height:19%"></i><i style="height:34%"></i><i style="height:18%"></i><i style="height:6%"></i><i style="height:25%"></i><i style="height:27%"></i><i style="height:15%"></i><i style="height:34%"></i><i style="height:47%"></i><i style="height:28%"></i><i style="height:29%"></i><i style="height:42%"></i><i style="height:25%"></i><i style="height:19%"></i><i style="height:42%"></i><i style="height:43%"></i><i style="height:32%"></i><i style="height:51%"></i><i style="height:58%"></i><i style="height:36%"></i><i style="height:39%"></i><i style="height:52%"></i><i style="height:37%"></i><i style="height:36%"></i><i style="height:61%"></i><i style="height:59%"></i><i style="height:49%"></i><i style="height:66%"></i><i style="height:67%"></i><i style="height:44%"></i><i style="height:52%"></i><i style="height:66%"></i><i style="height:52%"></i><i style="height:56%"></i><i style="height:81%"></i><i style="height:74%"></i><i style="height:62%"></i><i style="height:78%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:67%"></i><i style="height:83%"></i><i style="height:70%"></i><i style="height:77%"></i><i style="height:99%"></i></div>
-<div class="times"><div><h3>Daytime</h3><p>Loungy, new indie and new funk</p></div><div><h3>Social hour</h3><p>80s to 2000s, funk, disco and indie</p></div><div><h3>Late</h3><p>Upbeat, funky and danceable</p></div></div>
-<p class="cap">An example for a restaurant with a full bar. The energy rises through the day.</p></div>
+<header class="hero">
+<img class="logo" src="/logo.png" alt="BADBEAT">
+<h1>Music for every hour you're open</h1>
+<div class="row"><p class="lead">Custom playlists for bars, restaurants, retail stores, salons and spas in Las Vegas, chosen song by song by a DJ.</p>
+<div class="go"><a class="btn" href="#contact">Tell me about your place</a><a class="btn line" href="#how">See how it works</a></div></div>
 </header>
 <main>
-<section class="band"><h2>Every place needs its own sound</h2><div class="three">
-<div><h3>Bars</h3><p>Separate day and night playlists, so the room can build as it fills.</p></div>
-<div><h3>Restaurants</h3><p>Easy listening early, more energy at social hour and an upbeat finish after dinner.</p></div>
-<div><h3>Retail stores</h3><p>Music that fits your brand and the people who shop with you.</p></div>
-<div><h3>Salons</h3><p>A friendly mood that works for clients and for the team who hear it all day.</p></div>
-<div><h3>Spas</h3><p>Calm, slow music with no sudden changes.</p></div>
-</div></section>
-<section class="band grey" id="how"><h2>How it works</h2><div class="three four">
-<div><h3>We talk</h3><p>You tell me the vibe you want, the music you like and what should never play.</p></div>
-<div><h3>I visit</h3><p>I look at the design of the place and the people who come in.</p></div>
-<div><h3>I build it</h3><p>You get playlists for the different parts of your day.</p></div>
-<div><h3>I keep it fresh</h3><p>New songs are added every month, so regulars and staff don't hear the same thing.</p></div>
-</div></section>
-<section class="band"><h2>Who makes them</h2><p class="lead">I'm BADBEAT, a Las Vegas DJ for more than 20 years. I choose the songs myself, and each business gets its own rules, including whether explicit songs are okay.</p></section>
-</main>
-<section class="band dark" id="contact">
-<h2>Tell me about your place</h2><p class="lead">Send the name, the hours and the kind of guests you have.</p>
-<a class="mail" href="mailto:bookings@mntra.vegas?subject=Business%20playlists">bookings@mntra.vegas</a>
-<div class="foot"><a href="https://www.djbadbeat.com">djbadbeat.com</a><a href="https://www.instagram.com/badbeat">Instagram</a><span>MNTRA Entertainment LLC, Las Vegas</span></div>
+<section class="day" aria-label="Example of a day of music">
+<fieldset class="pick"><legend>See an example day</legend>
+<label><input type="radio" name="v" id="rest" checked>Restaurant</label>
+<label><input type="radio" name="v" id="bar">Bar</label></fieldset>
+<div class="parts rest">
+<div class="part p1"><h3>Daytime</h3><p class="vibe">Loungy and easy, with new indie and new funk.</p><p class="who">Khruangbin, Sade, FKJ</p><div class="wave" aria-hidden="true"><i style="height:25%"></i><i style="height:24%"></i><i style="height:15%"></i><i style="height:26%"></i><i style="height:26%"></i><i style="height:9%"></i><i style="height:12%"></i><i style="height:21%"></i><i style="height:10%"></i><i style="height:12%"></i><i style="height:29%"></i><i style="height:24%"></i><i style="height:15%"></i><i style="height:24%"></i><i style="height:21%"></i><i style="height:6%"></i><i style="height:12%"></i><i style="height:23%"></i><i style="height:13%"></i><i style="height:17%"></i><i style="height:32%"></i><i style="height:22%"></i><i style="height:12%"></i><i style="height:21%"></i><i style="height:17%"></i><i style="height:6%"></i><i style="height:16%"></i><i style="height:26%"></i></div></div>
+<div class="part p2"><h3>Social hour</h3><p class="vibe">Funk, disco and indie, with songs people know from the 80s to the 2000s.</p><p class="who">Jungle, Parcels, Jamiroquai</p><div class="wave" aria-hidden="true"><i style="height:54%"></i><i style="height:39%"></i><i style="height:45%"></i><i style="height:63%"></i><i style="height:43%"></i><i style="height:27%"></i><i style="height:44%"></i><i style="height:39%"></i><i style="height:23%"></i><i style="height:45%"></i><i style="height:59%"></i><i style="height:40%"></i><i style="height:45%"></i><i style="height:58%"></i><i style="height:35%"></i><i style="height:24%"></i><i style="height:44%"></i><i style="height:40%"></i><i style="height:29%"></i><i style="height:53%"></i><i style="height:61%"></i><i style="height:38%"></i><i style="height:42%"></i><i style="height:52%"></i><i style="height:28%"></i><i style="height:24%"></i><i style="height:49%"></i><i style="height:44%"></i></div></div>
+<div class="part p3"><h3>After dinner</h3><p class="vibe">Upbeat nu-disco and funky house, then singalongs.</p><p class="who">Daft Punk, Purple Disco Machine, Crazy P</p><div class="wave" aria-hidden="true"><i style="height:69%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:90%"></i><i style="height:53%"></i><i style="height:60%"></i><i style="height:73%"></i><i style="height:43%"></i><i style="height:46%"></i><i style="height:84%"></i><i style="height:74%"></i><i style="height:61%"></i><i style="height:89%"></i><i style="height:81%"></i><i style="height:43%"></i><i style="height:56%"></i><i style="height:71%"></i><i style="height:45%"></i><i style="height:57%"></i><i style="height:93%"></i><i style="height:76%"></i><i style="height:60%"></i><i style="height:84%"></i><i style="height:69%"></i><i style="height:36%"></i><i style="height:58%"></i><i style="height:74%"></i><i style="height:52%"></i></div></div>
+</div>
+<div class="parts bar">
+<div class="part p1"><h3>Day</h3><p class="vibe">80s new wave, alternative, indie dance and funk.</p><p class="who">Talking Heads, Tame Impala, The Temper Trap</p><div class="wave" aria-hidden="true"><i style="height:25%"></i><i style="height:24%"></i><i style="height:15%"></i><i style="height:26%"></i><i style="height:26%"></i><i style="height:9%"></i><i style="height:12%"></i><i style="height:21%"></i><i style="height:10%"></i><i style="height:12%"></i><i style="height:29%"></i><i style="height:24%"></i><i style="height:15%"></i><i style="height:24%"></i><i style="height:21%"></i><i style="height:6%"></i><i style="height:12%"></i><i style="height:23%"></i><i style="height:13%"></i><i style="height:17%"></i><i style="height:32%"></i><i style="height:22%"></i><i style="height:12%"></i><i style="height:21%"></i><i style="height:17%"></i><i style="height:6%"></i><i style="height:16%"></i><i style="height:26%"></i></div></div>
+<div class="part p3"><h3>Night</h3><p class="vibe">Party hip hop and R&amp;B, pop, dance classics and singalongs.</p><p class="who">Usher, Bruno Mars, Paramore</p><div class="wave" aria-hidden="true"><i style="height:69%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:90%"></i><i style="height:53%"></i><i style="height:60%"></i><i style="height:73%"></i><i style="height:43%"></i><i style="height:46%"></i><i style="height:84%"></i><i style="height:74%"></i><i style="height:61%"></i><i style="height:89%"></i><i style="height:81%"></i><i style="height:43%"></i><i style="height:56%"></i><i style="height:71%"></i><i style="height:45%"></i><i style="height:57%"></i><i style="height:93%"></i><i style="height:76%"></i><i style="height:60%"></i><i style="height:84%"></i><i style="height:69%"></i><i style="height:36%"></i><i style="height:58%"></i><i style="height:74%"></i><i style="height:52%"></i></div></div>
+</div>
+<p class="cap">Examples only. Yours is built for your place.</p>
+<div style="height:clamp(40px,5vw,72px)"></div>
 </section>
+
+<section class="band places">
+<h2>Every place needs its own sound</h2>
+<dl>
+<div><dt>Restaurants</dt><dd>Easy listening early, more energy at social hour and an upbeat finish after dinner.</dd></div>
+<div><dt>Bars</dt><dd>Separate day and night playlists, so the room can build as it fills.</dd></div>
+<div><dt>Retail stores</dt><dd>Music that fits your brand and the people who shop with you.</dd></div>
+<div><dt>Salons</dt><dd>A friendly mood that works for clients and for the team who hear it all day.</dd></div>
+<div><dt>Spas</dt><dd>Calm, slow music with no sudden changes.</dd></div>
+</dl>
+</section>
+
+<section class="band how" id="how"><h2>How it works</h2>
+<ol>
+<li><h3>We talk</h3><p>You tell me the vibe you want, the music you like and what should never play.</p></li>
+<li><h3>I visit</h3><p>I look at the design of the place and the people who come in.</p></li>
+<li><h3>I build it</h3><p>You get a playlist for each part of your day.</p></li>
+<li><h3>I keep it fresh</h3><p>New songs are added every month, so regulars and staff don't hear the same thing.</p></li>
+</ol></section>
+
+<section class="me">
+<div class="pic" role="img" aria-label="BADBEAT putting on headphones at the decks"></div>
+<div class="txt"><h2>Chosen by a DJ who reads rooms</h2>
+<p class="lead">I'm BADBEAT. I've been a DJ for more than 20 years, playing Las Vegas lounges, restaurants, bars and clubs.</p>
+<p class="lead">I choose every song myself. Each business gets its own rules, including whether explicit songs are okay.</p></div>
+</section>
+
+<section class="band"><h2>Hear my taste</h2>
+<p class="lead">These are DJ mixes, not business playlists, but they show the range.</p>
+<div class="hear">
+<div><h3>Laid back</h3><p>Deep, loungy grooves.</p><iframe loading="lazy" allow="autoplay" title="Summer Cloudy Days mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fartisan-dinner&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+<div><h3>Social</h3><p>Disco, 80s and nu-disco.</p><iframe loading="lazy" allow="autoplay" title="Disco and 80s mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fdisco-80s-nudisco-wav&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+<div><h3>Late</h3><p>Upbeat disco house.</p><iframe loading="lazy" allow="autoplay" title="Disco house mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fdisco-house-wav&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+</div></section>
+
+<section class="band ask">
+<h2>Good to know</h2>
+<div>
+<details open><summary>Can we play it from a personal Spotify account?</summary><p>No. Personal streaming accounts are for personal use only. Businesses need a music service licensed for business use. That service is separate from my work, and we talk about it before I start.</p></details>
+<details><summary>Can you keep explicit songs out?</summary><p>Yes. Some places want clean music only and some don't mind. You set the rule and I follow it.</p></details>
+<details><summary>How many playlists do we need?</summary><p>It depends on your hours and how the room changes. A bar may need two, for day and night. A restaurant open from lunch to late may need three.</p></details>
+<details><summary>We already have playlists. Can you improve them?</summary><p>Yes. I can take out repeated songs, add new ones and keep the vibe you like.</p></details>
+</div>
+</section>
+
+<section class="band dark book" id="contact">
+<div><h2>Tell me about your place</h2>
+<p class="lead">Send what you can. We'll talk through the rest.</p>
+<a class="mail" href="mailto:bookings@mntra.vegas?subject=Business%20playlists">bookings@mntra.vegas</a></div>
+<form id="f">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Business name<input name="business" autocomplete="organization"></label>
+<label>Type of place<select name="type"><option>Restaurant</option><option>Bar</option><option>Retail store</option><option>Salon</option><option>Spa</option><option>Something else</option></select></label>
+<label>Opening hours<input name="hours"></label>
+<label class="wide">Your guests and the vibe you want<textarea name="about" rows="4"></textarea></label>
+<button class="btn wide">Write the email</button>
+<p class="note wide" role="status" id="s">This opens an email with your details, ready for you to send.</p>
+</form>
+</section>
+</main>
+<footer><span>MNTRA Entertainment LLC, Las Vegas</span><a href="https://www.djbadbeat.com">djbadbeat.com</a><a href="https://www.instagram.com/badbeat">Instagram</a><a href="https://soundcloud.com/badbeat">SoundCloud</a></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(this),g=function(k){return String(d.get(k)||'').trim()||'Not given'};
+  var body=['Name: '+g('name'),'Business: '+g('business'),'Type: '+g('type'),'Hours: '+g('hours'),'',g('about')].join('\r\n');
+  var link='mailto:bookings@mntra.vegas?subject='+encodeURIComponent('Playlists for '+(d.get('business')||'my business'))+'&body='+encodeURIComponent(body);
+  var s=document.getElementById('s'),a=document.createElement('a');
+  a.href=link;a.textContent='try again';
+  s.replaceChildren('Your email app should open with your details. Press send there. If it did not open, ',a,' or write to bookings@mntra.vegas.');
+  window.location.href=link;
+});
+</script>
 </body>
 </html>
