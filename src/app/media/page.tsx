@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const images = [
-    "/image1.jpg", "/image2.jpg", "/image3.jpg", "/image4.jpg" 
+    "/image1.jpg", "/image2.jpg", "/image3.jpg"
 ];
 
 export default function MediaPage() {
