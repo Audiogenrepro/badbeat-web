@@ -1,14 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import eventsData from "@/data/events.json";
 import mixesData from "@/data/mixes.json";
-import { Event } from "@/types";
+import { getUpcomingEvents } from "@/lib/events";
+
+export const revalidate = 3600;
 
 export default function Home() {
   // Get upcoming 3 events
-  const upcomingEvents = (eventsData as Event[])
-    .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime())
-    .slice(0, 3);
+  const upcomingEvents = getUpcomingEvents().slice(0, 3);
 
   const featuredMix = mixesData.find((m) => m.featured) || mixesData[0];
 
@@ -84,6 +83,7 @@ export default function Home() {
       </section>
 
       {/* Upcoming Events */}
+      {upcomingEvents.length > 0 && (
       <section className="bg-black py-24 text-white">
         <div className="mx-auto max-w-5xl px-6">
           <div className="mb-12 flex items-end justify-between">
@@ -113,6 +113,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      )}
     </div>
   );
 }

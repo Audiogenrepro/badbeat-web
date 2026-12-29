@@ -1,9 +1,11 @@
-import eventsData from "@/data/events.json";
 import Image from "next/image";
-import { Event } from "@/types";
+import Link from "next/link";
+import { getUpcomingEvents } from "@/lib/events";
+
+export const revalidate = 3600;
 
 export default function EventsPage() {
-  const sortedEvents = (eventsData as Event[]).sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
+  const sortedEvents = getUpcomingEvents();
 
   // Generate JSON-LD
   const jsonLd = {
@@ -35,6 +37,19 @@ export default function EventsPage() {
       />
       <div className="mx-auto max-w-5xl">
         <h1 className="mb-12 font-heading text-5xl font-black uppercase">Tour Dates</h1>
+        {sortedEvents.length === 0 && (
+          <div className="border border-white/10 bg-neutral-900 p-8">
+            <p className="mb-6 text-lg">No public shows are announced right now.</p>
+            <div className="flex flex-wrap gap-4">
+              <Link href="/bookings" className="border border-white bg-white px-8 py-4 font-bold uppercase text-black transition hover:bg-black hover:text-white">
+                Book Badbeat
+              </Link>
+              <a href="https://instagram.com/badbeat" target="_blank" className="border border-white px-8 py-4 font-bold uppercase text-white transition hover:bg-white hover:text-black">
+                Follow on Instagram
+              </a>
+            </div>
+          </div>
+        )}
         <div className="grid gap-8">
             {sortedEvents.map((event) => (
                 <div key={event.id} className="flex flex-col md:flex-row gap-6 border border-white/10 bg-neutral-900 p-6">
