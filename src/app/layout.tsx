@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "BADBEAT | Las Vegas DJ",
   description,
   metadataBase: new URL("https://www.djbadbeat.com"),
-  openGraph: { title: "BADBEAT", description, images: ["/edc-2026.jpg"], url: "/" },
+  openGraph: { title: "BADBEAT", description, images: ["/edc-stage.jpg"], url: "/" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

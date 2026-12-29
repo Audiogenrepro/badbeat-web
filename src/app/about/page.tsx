@@ -16,7 +16,7 @@ export default function AboutPage() {
     <div className="pt-18">
       <div className="grid lg:grid-cols-[5fr_6fr]">
         <div className="relative min-h-[110vw] lg:min-h-[860px]">
-          <Image src="/heros.jpg" alt="Portrait of BADBEAT in sunglasses and a black shirt" fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover object-[50%_30%]" priority />
+          <Image src="/edc-close.jpg" alt="BADBEAT playing at EDC Las Vegas 2026" fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover object-[60%_30%]" priority />
         </div>
         <div className="px-5 py-16 md:px-14 lg:py-20">
           <h1 className="title">Music first. Always.</h1>

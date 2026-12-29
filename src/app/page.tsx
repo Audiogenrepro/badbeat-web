@@ -14,7 +14,7 @@ export default function Home() {
       <section className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden">
         <div className="absolute inset-x-0 top-18 bottom-[24%]">
           <Image
-            src="/edc-2026.jpg"
+            src="/edc-stage.jpg"
             alt="BADBEAT on stage with one arm raised in front of the crowd at EDC Las Vegas 2026"
             fill
             sizes="100vw"
@@ -87,7 +87,7 @@ export default function Home() {
 
       <section className="grid md:grid-cols-2">
         <div className="relative min-h-[110vw] bg-panel md:min-h-[720px]">
-          <Image src="/heros.jpg" alt="Portrait of BADBEAT in sunglasses and a black shirt" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_30%]" />
+          <Image src="/edc-portrait.jpg" alt="BADBEAT smiling behind the decks at EDC Las Vegas 2026" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_40%]" />
         </div>
         <div className="flex flex-col justify-center bg-white px-5 py-16 text-black md:px-16">
           <h2 className="title">Music first. Always.</h2>

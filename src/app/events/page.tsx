@@ -37,7 +37,7 @@ export default function EventsPage() {
       <h1 className="title mb-12">Events</h1>
       {sortedEvents.length === 0 ? (
         <div className="relative flex min-h-[460px] flex-col justify-end overflow-hidden p-6 md:min-h-[560px] md:p-12">
-          <Image src="/image1.jpg" alt="" fill sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
+          <Image src="/edc-headphones.jpg" alt="" fill sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover object-[60%_30%]" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-black/10" />
           <div className="relative">
             <p className="max-w-xl text-3xl leading-tight font-black md:text-4xl">No public shows are announced right now.</p>
