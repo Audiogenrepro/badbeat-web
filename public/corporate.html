@@ -2,74 +2,174 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>BADBEAT corporate DJ</title>
+<title>BADBEAT | DJ for corporate events in Las Vegas</title>
+<meta name="description" content="Las Vegas DJ for conventions, company parties and private events.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;700;900&display=swap">
+<meta property="og:title" content="BADBEAT | DJ for corporate events in Las Vegas">
+<meta property="og:description" content="Conventions, company parties and private events.">
+<meta property="og:image" content="https://www.djbadbeat.com/corp-portrait.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;900&display=swap">
 <style>
+:root{--ink:#050505;--red:#ff3a1d;--soft:#c9c2c0;--line:#d9d5d3;--edge:max(20px,calc((100vw - 1200px)/2))}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:#000;color-scheme:light;font:17px/1.55 Figtree,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}h1,h2,h3,p,ul{margin:0}
-h1{font-size:clamp(40px,7vw,76px);line-height:1.02;font-weight:900;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(28px,4vw,42px);line-height:1.08;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
-h3{font-size:21px;line-height:1.25;font-weight:700}
-.band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1160px)/2))}
-.dark{background:#000;color:#fff}.grey{background:#ececec}
-.logo{font-size:32px;line-height:1;letter-spacing:-.02em;font-weight:900}.logo span{font-weight:300}
-header{position:relative;overflow:hidden}
-header>*{position:relative}
-.lead{font-size:20px;line-height:1.5;max-width:34em;margin-top:20px}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.go a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font-weight:700;text-decoration:none;border:2px solid currentColor}
-.go a.on{background:#fff;color:#000;border-color:#fff}
-.go a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #888;outline-offset:3px}
-.two,.three{display:grid;gap:36px 48px;margin-top:36px}
-.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
-.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
-.three>div{border-top:4px solid;padding-top:16px}
-.two p,.three p{margin-top:8px;max-width:36em}
-.big{font-size:clamp(24px,3.6vw,38px);line-height:1.3;font-weight:700;margin-top:28px;text-wrap:pretty}
-.mail{display:inline-block;font-size:clamp(24px,5.4vw,56px);line-height:1.1;font-weight:900;letter-spacing:-.02em;margin-top:24px}
-.foot{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:56px;font-size:16px}
-.foot a{display:inline-flex;min-height:44px;align-items:center}.foot span{display:inline-flex;align-items:center}
-header.band{min-height:min(720px,92vh);display:flex;flex-direction:column;justify-content:space-between;gap:72px;padding-top:36px}
-.intro{max-width:min(620px,48vw)}.intro h1{font-size:clamp(40px,6vw,76px)}
-header .disc{position:absolute;width:56vw;right:-14vw;top:50%;transform:translateY(-50%)}
-@media(max-width:800px){.intro{max-width:none}header .disc{top:0;transform:translateY(-28%);width:480px;right:-200px}header.band{gap:200px}}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:18px/1.55 Figtree,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3,p,ol,dl,dd{margin:0}img{display:block;max-width:100%}
+h1{font-size:clamp(44px,6.3vw,92px);line-height:.98;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px);line-height:1.02;font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;font-weight:900;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(64px,8vw,120px) var(--edge)}
+.dark{background:var(--ink);color:#fff}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:36em;margin-top:20px;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;font:700 18px/1.2 Figtree,Arial,sans-serif;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#000;cursor:pointer}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.line{background:none;border-color:#fff;color:#fff}.btn.line:hover{background:#fff;color:#000}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+
+.hero{display:grid;grid-template-columns:1.12fr 1fr;min-height:min(860px,100svh);background:var(--ink);color:#fff}
+.hero .say{display:flex;flex-direction:column;justify-content:space-between;gap:64px;padding:32px clamp(28px,4vw,64px) clamp(40px,5vw,72px) var(--edge)}
+.hero .logo{width:190px;height:auto}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 20%}
+
+.proof{display:grid;grid-template-columns:repeat(3,1fr);background:var(--red);color:#000;padding:0 var(--edge)}
+.proof p{padding:26px 28px;font-size:18px;line-height:1.35}
+.proof p:first-child{padding-left:0}.proof p+p{border-left:2px solid #000}
+.proof b{display:block;font-weight:900;font-size:22px;letter-spacing:-.01em}
+
+.night{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.night>div{display:flex;flex-direction:column}.night iframe{margin-top:auto}
+.night p{margin:8px 0 20px;color:var(--soft)}
+.night iframe{display:block;width:100%;height:166px;border:0;background:#161313}
+.night h3::before{content:"";display:block;height:8px;background:var(--red);margin-bottom:20px;width:var(--w)}
+
+.events{display:grid;grid-template-columns:1fr 1.5fr;gap:48px 80px}
+.events dl>div{padding:24px 0;border-top:2px solid var(--ink)}
+.events dl>div:last-child{border-bottom:2px solid var(--ink)}
+dt{font-size:clamp(24px,2.6vw,34px);line-height:1.15;font-weight:900;letter-spacing:-.02em}dd{margin-top:6px}
+
+.work{display:grid;grid-template-columns:1fr 1fr;background:#f1eeed}
+.work .pic{min-height:560px;background:url(/corp-crowd.jpg) 50% 60%/cover}
+.work .txt{padding:clamp(56px,7vw,110px) var(--edge) clamp(56px,7vw,110px) clamp(28px,5vw,80px)}
+.work h3{margin-top:36px}.work h3+p{margin-top:8px}
+
+.ask{display:grid;grid-template-columns:1fr 1.5fr;gap:40px 80px}
+details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
+summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-size:21px;line-height:1.3;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:30px;line-height:1}details[open] summary::after{content:"\2212"}
+details p{padding:0 40px 24px 0;max-width:38em}
+
+.book{display:grid;grid-template-columns:1fr 1.4fr;gap:48px 80px}
+.book form{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+label{display:grid;gap:8px;font-weight:700}
+.wide{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:54px;padding:12px 14px;border:2px solid #8a8280;border-radius:0;background:#161313;color:#fff;font:400 18px/1.4 Figtree,Arial,sans-serif;color-scheme:dark}
+input:focus,select:focus,textarea:focus{border-color:#fff}
+.note{color:var(--soft);font-size:16px}
+.mail{display:inline-block;margin-top:24px;font-weight:700;font-size:20px;text-underline-offset:5px;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;gap:8px 32px;padding:24px var(--edge) 40px;background:var(--ink);color:var(--soft);font-size:16px;align-items:center}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:960px){.night{grid-template-columns:1fr}.events,.ask,.book{grid-template-columns:1fr}}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;min-height:0}.hero .pic{order:-1;height:min(104vw,56svh)}.hero .say{padding:28px 20px 48px;gap:28px}
+.proof{grid-template-columns:1fr}.proof p,.proof p:first-child{padding:16px 0}.proof p+p{border-left:0;border-top:2px solid #000}
+.work{grid-template-columns:1fr}.work .pic{min-height:0;aspect-ratio:1/1}.work .txt{padding:48px 20px 64px}
+.go .btn{width:100%}}
+@media(max-width:480px){.book form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band dark">
-<svg class="disc" viewBox="0 0 600 600" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.5"><circle cx="300" cy="300" r="298" stroke-opacity="1"/><circle cx="300" cy="300" r="289" stroke-opacity="0.35"/><circle cx="300" cy="300" r="280" stroke-opacity="0.35"/><circle cx="300" cy="300" r="271" stroke-opacity="0.35"/><circle cx="300" cy="300" r="262" stroke-opacity="0.35"/><circle cx="300" cy="300" r="253" stroke-opacity="0.35"/><circle cx="300" cy="300" r="244" stroke-opacity="1"/><circle cx="300" cy="300" r="235" stroke-opacity="0.35"/><circle cx="300" cy="300" r="226" stroke-opacity="0.35"/><circle cx="300" cy="300" r="217" stroke-opacity="0.35"/><circle cx="300" cy="300" r="208" stroke-opacity="0.35"/><circle cx="300" cy="300" r="199" stroke-opacity="0.35"/><circle cx="300" cy="300" r="190" stroke-opacity="1"/><circle cx="300" cy="300" r="181" stroke-opacity="0.35"/><circle cx="300" cy="300" r="172" stroke-opacity="0.35"/><circle cx="300" cy="300" r="163" stroke-opacity="0.35"/><circle cx="300" cy="300" r="154" stroke-opacity="0.35"/><circle cx="300" cy="300" r="145" stroke-opacity="0.35"/><circle cx="300" cy="300" r="136" stroke-opacity="1"/><circle cx="300" cy="300" r="127" stroke-opacity="0.35"/><circle cx="300" cy="300" r="118" stroke-opacity="0.35"/></g><circle cx="300" cy="300" r="98" fill="#fff"/><circle cx="300" cy="300" r="10"/></svg>
-<div class="logo"><span>bad</span>beat.</div>
-<div class="intro"><h1>A DJ for your Las Vegas event</h1>
+<header class="hero">
+<div class="say">
+<img class="logo" src="/logo.png" alt="BADBEAT">
+<div><h1>The DJ for your Las Vegas event</h1>
 <p class="lead">Conventions, company parties and private events, with music chosen for the people in the room.</p>
-<div class="go"><a class="on" href="#contact">Check a date</a><a href="#music">See the music</a></div></div>
+<div class="go"><a class="btn" href="#contact">Check your date</a><a class="btn line" href="#music">Hear the music</a></div></div>
+</div>
+<div class="pic"><img src="/corp-portrait.jpg" alt="BADBEAT smiling behind the decks" fetchpriority="high"></div>
 </header>
 <main>
-<section class="band"><h2>Events I play</h2><div class="three">
-<div><h3>Conventions</h3><p>After-parties, receptions and evening events for attendees and clients.</p></div>
-<div><h3>Company parties</h3><p>Holiday parties, team celebrations and client nights.</p></div>
-<div><h3>Private events</h3><p>Dinners, birthdays and private parties in venues or homes.</p></div>
-</div></section>
-<section class="band grey" id="music"><h2>Music for a mixed crowd</h2>
-<p class="big">Funk, disco, soul, 80s, 90s, 2000s, indie, pop, feel-good hip hop, nu-disco and house.</p>
-<p class="lead">We talk about your guests and the vibe you want. I prepare the music for that crowd, then adjust to the room on the night.</p></section>
-<section class="band"><h2>Experience</h2><div class="two">
-<div><h3>Corporate</h3><p>In 2026 I played a company party in Las Vegas. The same company then booked me for a series of its convention after-parties.</p></div>
-<div><h3>Clubs and festivals</h3><p>I have been a DJ for more than 20 years and played EDC Las Vegas 2026 at Neon Garden. I created Techno Taco Tuesday in 2014, and it has run in Las Vegas for over 10 years.</p></div>
-</div></section>
-<section class="band grey"><h2>How booking works</h2><div class="three">
-<div><h3>Tell me about it</h3><p>Send the date, venue, number of guests and the vibe you want.</p></div>
-<div><h3>Agree by email</h3><p>You get the details in writing and one invoice, even for several dates.</p></div>
-<div><h3>Sound and equipment</h3><p>The venue typically provides sound, lighting and DJ gear. If there is no DJ gear, I can bring my own controller. We confirm it all before the date.</p></div>
-</div></section>
-</main>
-<section class="band dark" id="contact">
-<h2>Check a date</h2><p class="lead">Tell me the date, the venue and a little about your guests.</p>
-<a class="mail" href="mailto:bookings@mntra.vegas?subject=Corporate%20event">bookings@mntra.vegas</a>
-<div class="foot"><a href="https://www.djbadbeat.com">djbadbeat.com</a><a href="https://www.instagram.com/badbeat">Instagram</a><span>MNTRA Entertainment LLC, Las Vegas</span></div>
+<div class="proof">
+<p><b>Convention after-parties</b>Booked for a series of them in 2026</p>
+<p><b>More than 20 years</b>As a DJ in clubs, lounges and restaurants</p>
+<p><b>EDC Las Vegas 2026</b>Played the Neon Garden stage</p>
+</div>
+
+<section class="band dark" id="music">
+<h2>Music for each part of the night</h2>
+<p class="lead">Your guests won't all like the same songs. I plan the music around them, then adjust to the room on the night.</p>
+<div class="night">
+<div style="--w:33%"><h3>Guests arrive</h3><p>Funk, soul, disco and indie, at a level where people can talk.</p>
+<iframe loading="lazy" allow="autoplay" title="Disco and 80s mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fdisco-80s-nudisco-wav&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+<div style="--w:66%"><h3>The room warms up</h3><p>Songs people know from the 80s, 90s and 2000s, with nu-disco.</p>
+<iframe loading="lazy" allow="autoplay" title="Pop and nu-disco mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fpop-nu-disco-wav&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+<div style="--w:100%"><h3>Everyone dances</h3><p>Pop, house and feel-good hip hop.</p>
+<iframe loading="lazy" allow="autoplay" title="Pop dance mix by BADBEAT on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbadbeat%2Fpop-dance-wav&color=%23ff3a1d&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false"></iframe></div>
+</div>
 </section>
+
+<section class="band events">
+<h2>Events I play</h2>
+<dl>
+<div><dt>Conventions</dt><dd>After-parties, receptions and evening events for attendees and clients.</dd></div>
+<div><dt>Company parties</dt><dd>Holiday parties, team celebrations and client nights.</dd></div>
+<div><dt>Private events</dt><dd>Dinners, birthdays and private parties in venues or homes.</dd></div>
+</dl>
+</section>
+
+<section class="work">
+<div class="pic" role="img" aria-label="BADBEAT playing to a crowd at EDC Las Vegas 2026"></div>
+<div class="txt"><h2>Who you're booking</h2>
+<h3>Hired again after one party</h3><p>In 2026 I played a company party in Las Vegas. The same company then booked me for a series of its convention after-parties, in Las Vegas and other US cities.</p>
+<h3>Trusted by clubs and festivals</h3><p>I played EDC Las Vegas 2026 at Neon Garden. I also created Techno Taco Tuesday in 2014, and it has run in Las Vegas for over 10 years.</p>
+</div>
+</section>
+
+<section class="band ask">
+<h2>What planners need to know</h2>
+<div>
+<details open><summary>Who provides the sound and equipment?</summary><p>The venue typically provides sound, lighting and DJ gear. If there is no DJ gear, I can bring my own controller. We confirm it all before the date.</p></details>
+<details><summary>Can we choose the music?</summary><p>Yes. Tell me the vibe, the songs you want to hear and anything that should not play. I prepare the music around that.</p></details>
+<details><summary>How do we confirm the booking?</summary><p>We agree on the details by email, so you have everything in writing, and you get one invoice.</p></details>
+<details><summary>Can we book more than one date?</summary><p>Yes. Several dates can go together as one package on one invoice.</p></details>
+<details><summary>Do you travel?</summary><p>Yes. I live in Las Vegas and have played company events in other US cities.</p></details>
+</div>
+</section>
+
+<section class="band dark book" id="contact">
+<div><h2>Check your date</h2>
+<p class="lead">Send what you know so far. The rest can wait.</p>
+<a class="mail" href="mailto:bookings@mntra.vegas?subject=Corporate%20event">bookings@mntra.vegas</a></div>
+<form id="f">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Company<input name="company" autocomplete="organization"></label>
+<label>Event date<input name="date" type="date"></label>
+<label>Number of guests<input name="guests" inputmode="numeric"></label>
+<label>Type of event<select name="type"><option>Convention event</option><option>Company party</option><option>Private event</option><option>Something else</option></select></label>
+<label>Venue<input name="venue"></label>
+<label class="wide">About your guests and the vibe you want<textarea name="about" rows="4"></textarea></label>
+<button class="btn wide">Write the email</button>
+<p class="note wide" role="status" id="s">This opens an email with your details, ready for you to send.</p>
+</form>
+</section>
+</main>
+<footer><span>MNTRA Entertainment LLC, Las Vegas</span><a href="https://www.djbadbeat.com">djbadbeat.com</a><a href="https://www.instagram.com/badbeat">Instagram</a><a href="https://soundcloud.com/badbeat">SoundCloud</a></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(this),g=function(k){return String(d.get(k)||'').trim()||'Not given'};
+  var body=['Name: '+g('name'),'Company: '+g('company'),'Event: '+g('type'),'Date: '+g('date'),'Guests: '+g('guests'),'Venue: '+g('venue'),'',g('about')].join('\r\n');
+  var link='mailto:bookings@mntra.vegas?subject='+encodeURIComponent(g('type')+(d.get('date')?', '+d.get('date'):''))+'&body='+encodeURIComponent(body);
+  var s=document.getElementById('s'),a=document.createElement('a');
+  a.href=link;a.textContent='try again';
+  s.replaceChildren('Your email app should open with your details. Press send there. If it did not open, ',a,' or write to bookings@mntra.vegas.');
+  window.location.href=link;
+});
+</script>
 </body>
 </html>
