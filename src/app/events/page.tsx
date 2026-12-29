@@ -1,7 +1,9 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getUpcomingEvents } from "@/lib/events";
 
+export const metadata: Metadata = { title: "Events | BADBEAT" };
 export const revalidate = 3600;
 
 export default function EventsPage() {
@@ -30,46 +32,42 @@ export default function EventsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-black px-6 py-20 text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <div className="mx-auto max-w-5xl">
-        <h1 className="mb-12 font-heading text-5xl font-black uppercase">Tour Dates</h1>
-        {sortedEvents.length === 0 && (
-          <div className="border border-white/10 bg-neutral-900 p-8">
-            <p className="mb-6 text-lg">No public shows are announced right now.</p>
-            <div className="flex flex-wrap gap-4">
-              <Link href="/bookings" className="border border-white bg-white px-8 py-4 font-bold uppercase text-black transition hover:bg-black hover:text-white">
-                Book Badbeat
-              </Link>
-              <a href="https://instagram.com/badbeat" target="_blank" className="border border-white px-8 py-4 font-bold uppercase text-white transition hover:bg-white hover:text-black">
-                Follow on Instagram
-              </a>
+    <div className="wrap min-h-[80vh] pt-36 pb-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <h1 className="title mb-12">Events</h1>
+      {sortedEvents.length === 0 ? (
+        <div className="relative flex min-h-[460px] flex-col justify-end overflow-hidden p-6 md:min-h-[560px] md:p-12">
+          <Image src="/image1.jpg" alt="" fill sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 to-black/10" />
+          <div className="relative">
+            <p className="max-w-xl text-3xl leading-tight font-black md:text-4xl">No public shows are announced right now.</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link href="/bookings" className="btn btn-solid">Book BADBEAT</Link>
+              <a href="https://instagram.com/badbeat" target="_blank" rel="noopener" className="btn btn-line">Follow on Instagram</a>
             </div>
           </div>
-        )}
-        <div className="grid gap-8">
-            {sortedEvents.map((event) => (
-                <div key={event.id} className="flex flex-col md:flex-row gap-6 border border-white/10 bg-neutral-900 p-6">
-                    <div className="relative h-48 w-full md:w-48 shrink-0 bg-black">
-                         <Image src={event.flyerImage || "/bblogo.png"} alt={event.name} fill className="object-cover" />
-                    </div>
-                    <div className="flex grow flex-col justify-center">
-                        <div className="mb-2 text-xl font-bold uppercase text-white">{new Date(event.date).toLocaleDateString("en-US", { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'})}</div>
-                        <h2 className="mb-1 font-heading text-3xl font-black uppercase text-white">{event.name}</h2>
-                        <div className="text-grey text-lg">{event.venue} // {event.city}</div>
-                    </div>
-                    <div className="flex shrink-0 items-center">
-                        <a href={event.ticketUrl} className="w-full md:w-auto border border-white bg-white px-8 py-4 text-center font-bold uppercase text-black transition hover:bg-black hover:text-white">
-                            Tickets
-                        </a>
-                    </div>
-                </div>
-            ))}
         </div>
-      </div>
+      ) : (
+        <ul className="border-t-2 border-white">
+          {sortedEvents.map((event) => (
+            <li key={event.id} className="grid gap-6 border-b border-white/30 py-8 md:grid-cols-[200px_1fr_auto] md:items-center">
+              <div className="relative aspect-[3/2] bg-panel">
+                <Image src={event.flyerImage || "/logo.png"} alt="" fill sizes="(min-width: 768px) 200px, 100vw" className="object-cover" />
+              </div>
+              <div>
+                <p className="text-soft">
+                  {new Date(event.date).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}
+                </p>
+                <h2 className="mt-1 text-3xl font-black tracking-tight">{event.name}</h2>
+                <p className="mt-1 text-lg">{event.venue}, {event.city}</p>
+              </div>
+              {event.ticketUrl.startsWith("http") && (
+                <a href={event.ticketUrl} target="_blank" rel="noopener" className="btn btn-solid">Tickets</a>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

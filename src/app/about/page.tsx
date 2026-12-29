@@ -1,67 +1,54 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+export const metadata: Metadata = { title: "About | BADBEAT" };
+
+const facts = [
+  ["From", "Mexico"],
+  ["Based in", "Las Vegas"],
+  ["Founder of", "Techno Taco Tuesday"],
+  ["Works with", "MNTRA and Tronic"],
+];
+
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-black px-6 py-20 text-white">
-      <div className="mx-auto max-w-4xl">
-        <h1 className="mb-12 font-heading text-5xl font-black uppercase tracking-tighter">
-          About
-        </h1>
-
-        <div className="grid gap-12 md:grid-cols-2">
-          {/* Bio Text */}
-          <div className="space-y-6 text-sm leading-relaxed text-grey md:text-base">
-            <p>
-              <strong className="text-white">BADBEAT</strong> is a producer and selector shaped by the desert heat of Las Vegas and the raw energy of Mexico.
-            </p>
-            <p>
-              Working strictly within the realms of stripped rhythm, repetition, and tension, his sound focuses on raw percussion, mechanical pulse, and subtle distortion. It is built to hold pressure on a floor—refined through real impact rather than theory.
-            </p>
-            <p>
-              As a resident at <span className="text-white">Techno Taco Tuesday</span>, he tests ideas directly in front of crowds week after week. His history includes sets alongside heavyweights such as Adam Beyer, Richie Hawtin, Green Velvet, Joseph Capriati, and Carl Cox.
-            </p>
-            <p>
-              Current work centers on studio output and the "badbeat" brand. New material is always in motion, guided by reduction, groove architecture, and sound design aimed at clarity, weight, and movement.
-            </p>
-            
-            <div className="pt-6">
-                <Link href="/bookings" className="inline-block border border-white px-8 py-3 text-sm font-bold uppercase text-white transition hover:bg-white hover:text-black">
-                    Contact for Bookings
-                </Link>
-            </div>
-          </div>
-
-          {/* Visual / Stats */}
-          <div className="relative min-h-[400px] border border-white/10 bg-neutral-900">
-             {/* Reusing the hero image here, but cropped to focus on the artist */}
-             <Image 
-                src="/heros.jpg" 
-                alt="Badbeat Profile" 
-                fill 
-                className="object-cover grayscale"
-             />
-          </div>
+    <div className="pt-18">
+      <div className="grid lg:grid-cols-[5fr_6fr]">
+        <div className="relative min-h-[110vw] lg:min-h-[860px]">
+          <Image src="/heros.jpg" alt="Portrait of BADBEAT in sunglasses and a black shirt" fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover object-[50%_30%]" priority />
         </div>
-
-        {/* Quick Stats / Footer info */}
-        <div className="mt-20 grid grid-cols-2 gap-8 border-t border-white/10 pt-8 md:grid-cols-4">
-            <div>
-                <h4 className="font-bold uppercase text-white">Origin</h4>
-                <p className="text-xs text-grey">MEXICO</p>
-            </div>
-            <div>
-                <h4 className="font-bold uppercase text-white">Base</h4>
-                <p className="text-xs text-grey">LAS VEGAS, NV</p>
-            </div>
-            <div>
-                <h4 className="font-bold uppercase text-white">Focus</h4>
-                <p className="text-xs text-grey">TECHNO | HOUSE | TECHOUSE</p>
-            </div>
-            <div>
-                <h4 className="font-bold uppercase text-white">Affiliation</h4>
-                <p className="text-xs text-grey">MNTRA | TRONIC | TTT</p>
-            </div>
+        <div className="px-5 py-16 md:px-14 lg:py-20">
+          <h1 className="title">Music first. Always.</h1>
+          <div className="mt-10 max-w-2xl space-y-6 text-lg leading-relaxed">
+            <p>
+              For more than two decades, BADBEAT has built a reputation for thoughtful musical storytelling and respect for the
+              dance floor. From Mexico and based in Las Vegas, he creates every set in the moment, guided by instinct,
+              curiosity and the people in front of him.
+            </p>
+            <p>
+              A lifetime of collecting records connects timeless classics, forgotten gems and forward-thinking productions.
+              That music has taken him to clubs, festivals and underground spaces across North America, Europe and Mexico.
+              In 2026 he played the Neon Garden stage at EDC Las Vegas.
+            </p>
+            <p>
+              BADBEAT has shared lineups with Adam Beyer, Richie Hawtin, Green Velvet, Joseph Capriati and Carl Cox. In 2014 he
+              founded Techno Taco Tuesday, a Las Vegas community built around discovery, connection and a shared love of
+              underground electronic music. It has run for more than ten years.
+            </p>
+            <p className="text-2xl leading-snug font-bold">
+              The best sets aren’t remembered for a single track. They’re remembered for how they made people feel.
+            </p>
+          </div>
+          <dl className="mt-12 grid grid-cols-2 gap-x-8 gap-y-6 border-t-2 border-white pt-8">
+            {facts.map(([k, v]) => (
+              <div key={k}>
+                <dt className="text-soft">{k}</dt>
+                <dd className="text-xl font-bold">{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <Link href="/bookings" className="btn btn-solid mt-12">Book BADBEAT</Link>
         </div>
       </div>
     </div>

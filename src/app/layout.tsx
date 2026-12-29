@@ -1,31 +1,28 @@
 import type { Metadata } from "next";
-import { Montserrat, Inter } from "next/font/google";
+import { Figtree } from "next/font/google";
 import "./globals.css";
-// 👇 THIS WAS MISSING
-import Navbar from "@/components/Navbar"; 
+import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/react";
 
-const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", weight: ["700", "900"] });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", weight: ["400", "500"] });
+const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree" });
+
+const description =
+  "Official website of BADBEAT, Las Vegas DJ and founder of Techno Taco Tuesday. Watch the EDC Las Vegas 2026 set, listen to mixes and book.";
 
 export const metadata: Metadata = {
-  title: "BADBEAT | Underground Techno & House",
-  description: "Official website for DJ Badbeat. Las Vegas based Underground Techno and Stripped House.",
+  title: "BADBEAT | Las Vegas DJ",
+  description,
   metadataBase: new URL("https://www.djbadbeat.com"),
+  openGraph: { title: "BADBEAT", description, images: ["/edc-2026.jpg"], url: "/" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${montserrat.variable} ${inter.variable} bg-background text-foreground antialiased selection:bg-white selection:text-black`}>
-        {/* 👇 THIS WAS ALSO LIKELY MISSING OR NOT WORKING WITHOUT THE IMPORT */}
+    <html lang="en" className={figtree.variable}>
+      <body className="antialiased selection:bg-red selection:text-black">
         <Navbar />
-        <main className="min-h-screen pt-20">{children}</main>
+        <main>{children}</main>
         <Footer />
         <Analytics />
       </body>

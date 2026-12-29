@@ -27,42 +27,51 @@ export default function BookingsPage() {
   }
 
   return (
-    <div className="min-h-screen bg-black px-6 py-20 text-white">
-      <div className="mx-auto max-w-2xl">
-        <h1 className="mb-4 font-heading text-5xl font-black uppercase">Bookings</h1>
-        <p className="mb-12 text-grey">For bookings and inquiries, please fill out the form below or email <a href="mailto:bookings@mntra.vegas" className="text-white underline">bookings@mntra.vegas</a>.</p>
-
-        <div className="mb-12 border border-white/20 bg-neutral-900 p-8">
-            <h2 className="mb-6 font-bold uppercase">Press Kit</h2>
-            <p className="mb-6 text-sm text-grey">Download the official EPK including hi-res photos, bio, and technical rider.</p>
-            <a href="/assets/badbeat-epk.pdf" download className="inline-block bg-white px-8 py-3 text-sm font-bold uppercase text-black transition hover:bg-grey">
-                Download Press Kit (PDF)
-            </a>
-        </div>
-
-          <form onSubmit={handleSubmit} className="flex flex-col gap-6">
-            <div className="grid gap-6 md:grid-cols-2">
-              <input name="name" type="text" placeholder="Promoter / Name" required className="bg-neutral-900 border border-white/20 p-4 text-white placeholder:text-neutral-600 focus:border-white focus:outline-none" />
-              <input name="email" type="email" placeholder="Email Address" required className="bg-neutral-900 border border-white/20 p-4 text-white placeholder:text-neutral-600 focus:border-white focus:outline-none" />
-            </div>
-            <div className="grid gap-6 md:grid-cols-2">
-                <input name="date" type="date" className="bg-neutral-900 border border-white/20 p-4 text-white placeholder:text-neutral-600 focus:border-white focus:outline-none" />
-                <input name="venue" type="text" placeholder="Venue / City" className="bg-neutral-900 border border-white/20 p-4 text-white placeholder:text-neutral-600 focus:border-white focus:outline-none" />
-            </div>
-            <textarea name="message" rows={5} placeholder="Tell us about the event..." required className="bg-neutral-900 border border-white/20 p-4 text-white placeholder:text-neutral-600 focus:border-white focus:outline-none" />
-            
-            <button type="submit" className="bg-white py-4 text-sm font-bold uppercase text-black transition hover:bg-grey">
-              Write the email
-            </button>
-            <p role="status" className="text-sm text-neutral-300">
-              {mailLink ? (
-                <>Your email app should open with your details. Press send there to reach us. If it did not open, <a href={mailLink} className="underline">try again</a> or write to {BOOKING_EMAIL}.</>
-              ) : (
-                <>This opens an email with your details, ready for you to send.</>
-              )}
-            </p>
-          </form>
+    <div className="wrap grid gap-14 pt-36 pb-24 lg:grid-cols-[1fr_1.3fr] lg:gap-20">
+      <div>
+        <h1 className="title">Bookings</h1>
+        <p className="mt-8 max-w-md text-lg leading-relaxed">
+          Send the details of your event, or write to{" "}
+          <a href={`mailto:${BOOKING_EMAIL}`} className="font-bold underline underline-offset-4 hover:text-red">{BOOKING_EMAIL}</a>.
+        </p>
+        <h2 className="mt-12 text-2xl font-black">Press kit</h2>
+        <p className="mt-2 max-w-md text-soft">Bio and photos for promoters.</p>
+        <a href="/assets/badbeat-epk.pdf" download className="btn btn-line mt-5">Download the PDF</a>
       </div>
+
+      <form onSubmit={handleSubmit} className="grid gap-6 md:grid-cols-2">
+        <label className="grid gap-2 font-bold">
+          Your name
+          <input name="name" type="text" autoComplete="name" required className="field font-normal" />
+        </label>
+        <label className="grid gap-2 font-bold">
+          Your email
+          <input name="email" type="email" autoComplete="email" required className="field font-normal" />
+        </label>
+        <label className="grid gap-2 font-bold">
+          Event date
+          <input name="date" type="date" className="field font-normal [color-scheme:dark]" />
+        </label>
+        <label className="grid gap-2 font-bold">
+          Venue and city
+          <input name="venue" type="text" className="field font-normal" />
+        </label>
+        <label className="grid gap-2 font-bold md:col-span-2">
+          About the event
+          <textarea name="message" rows={6} required className="field font-normal" />
+        </label>
+        <button type="submit" className="btn bg-red text-black hover:bg-white md:col-span-2">Write the email</button>
+        <p role="status" className="text-soft md:col-span-2">
+          {mailLink ? (
+            <>
+              Your email app should open with your details. Press send there to reach us. If it did not open,{" "}
+              <a href={mailLink} className="text-white underline">try again</a> or write to {BOOKING_EMAIL}.
+            </>
+          ) : (
+            <>This opens an email with your details, ready for you to send.</>
+          )}
+        </p>
+      </form>
     </div>
   );
 }
